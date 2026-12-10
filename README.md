@@ -13,4 +13,6 @@ Output
    simple interest = p*t*r
 ```
 
-_© 2022 XYZ, Inc._
+_© 2023 XYZ, Inc._
+git config --global user.email "ignatius.lintang@ui.ac.id"
+git config --global user.name "ils2023"
